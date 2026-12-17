@@ -1,10 +1,10 @@
 # AI · ERA — 人工智能发展与未来前景
 
-一个介绍人工智能最新进展的中文静态网站，数据更新至 2026 年 10 月。
+一个介绍人工智能最新进展的中文静态网站，趋势观察截至 2026 年 12 月 17 日，关键统计仍按各自发布日期与统计口径标注。
 
 **在线访问：** [https://zlm-test.site](https://zlm-test.site)
 
-网站从数据、历史、技术、行业、中国产业、挑战治理、未来趋势和入门术语八个角度，系统梳理 AI 的现状与前景。核心数据来自 CNNIC《生成式人工智能应用发展报告（2026）》、工业和信息化部、安永（EY）、Counterpoint Research 等 2026 年最新发布，以及斯坦福大学 HAI《2026 AI Index》的 2025 年度回顾。
+网站从数据、历史、技术、算力、行业、中国产业、挑战治理、未来趋势和入门术语九个角度，系统梳理 AI 的现状与前景。12 月更新补充了新华社对 11 月趋势的综述、DeepSeek V4.1 Flash、OpenAI Skydive、Cloudflare AI 基础设施协议，以及美国四州 AI 安全诉讼等公开信息。核心统计仍来自 CNNIC《生成式人工智能应用发展报告（2026）》、工业和信息化部、安永（EY）、Counterpoint Research 等 2026 年发布，以及斯坦福大学 HAI《2026 AI Index》的 2025 年度回顾。
 
 ## 功能特点
 
@@ -89,7 +89,7 @@ python -m http.server 8000
 2. **遵守口径与标注规则**：新数字需注明来源、统计时间与地区；投资、年化收入等指标遵循 `pages/about.html` 中的口径说明；预测值标"预测"，推算值标"推算"
 3. **优先一手来源**：按 `pages/about.html` 的来源分级引用；只有媒体或第三方来源时，正文注明"据报道"或"第三方统计"
 4. **检查链接**：确认页面中的来源链接仍可访问
-5. **更新日期与日志**：修改各页 `page-meta` 中的"本页更新于"、首页徽标与页脚日期，并在 `pages/about.html` 的更新日志表格中新增一行
+5. **更新日期与日志**：修改各页 `page-meta` 中的"本页更新于"、首页徽标与页脚日期，并在 `pages/about.html` 的更新日志表格中新增一行。临时新闻只写入经一手来源确认的趋势，不替代季度统计
 6. **本地预览后再发布**：用本地服务器检查各页面与插图，确认无误后再推送到 `main`
 
 ## 部署
@@ -110,5 +110,10 @@ python -m http.server 8000
 - [Epoch AI：前沿模型训练算力增长](https://epoch.ai/blog/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year)
 - [Counterpoint：2026 年上半年全球人形机器人出货量](https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026)
 - [国家发展改革委："十五五"规划纲要](https://www.ndrc.gov.cn/fggz/fzzlgh/gjfzgh/202603/U020260317369114704096.pdf)
+- [新华社：11月AI焦点：模型迭代重效率 应用治理同推进](https://www2.xinhuanet.com/tech/20261201/232aecabb7b3441e89edcf9577792700/c.html)
+- [DeepSeek：V4.1 Flash 进阶更新：自主执行，一步到位](https://api-docs.deepseek.com/zh-cn/news/news261214/)
+- [OpenAI：认识 Skydive](https://openai.com/zh-Hans-CN/index/meet-skydive/)
+- [Cloudflare：与领先 AI 公司达成超过 86 亿美元协议](https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/)
+- [Rhode Island Attorney General：四州起诉 AI 公司并要求独立安全监督](https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent)
 
 > 网站内容仅供学习与科普参考。部分数据转引自公开报道与报告解读，引用前请以原始来源为准。
