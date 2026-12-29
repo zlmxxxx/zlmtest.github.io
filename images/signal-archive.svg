@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-label="AI 时代信号档案示意图：模型、工具、算力与人共同组成执行系统">
+  <style>
+    text { font-family: "Aptos", "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+    .bg { fill: #101816; } .paper { fill: #17231f; stroke: #354a42; } .line { stroke: #47645a; } .muted { fill: #9db1a8; } .ink { fill: #f2f3e9; } .mint { fill: #8ce6c5; } .amber { fill: #e9ad67; } .quiet { fill: #6e867b; }
+    .signal { stroke: #8ce6c5; } .soft { fill: #8ce6c5; fill-opacity: .08; } .node { fill: #101816; stroke: #8ce6c5; } .amber-line { stroke: #e9ad67; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #f4f1e8; } .paper { fill: #fbfaf5; stroke: #cfd8cf; } .line { stroke: #b5c6bc; } .muted { fill: #557066; } .ink { fill: #19231f; } .mint { fill: #147d61; } .amber { fill: #a45f22; } .quiet { fill: #799087; }
+      .signal { stroke: #147d61; } .soft { fill: #147d61; fill-opacity: .08; } .node { fill: #fbfaf5; stroke: #147d61; } .amber-line { stroke: #a45f22; }
+    }
+  </style>
+  <rect class="bg" width="800" height="540" rx="18"/>
+  <path class="soft" d="M528 0h272v540H528z"/>
+  <text class="quiet" x="42" y="48" font-size="12" letter-spacing="2">FIELD NOTE / 2026—12</text>
+  <text class="ink" x="42" y="88" font-size="28" font-weight="700">从对话到执行</text>
+  <text class="muted" x="42" y="116" font-size="13">AI 系统的下一步，不只是回答得更像人</text>
+  <path class="line" d="M42 142H758" stroke-width="1"/>
+
+  <g transform="translate(42 178)">
+    <rect class="paper" width="190" height="106" rx="10"/>
+    <text class="quiet" x="18" y="26" font-size="11" letter-spacing="1.5">01 / MODEL</text>
+    <text class="ink" x="18" y="57" font-size="20" font-weight="700">大模型</text>
+    <text class="muted" x="18" y="82" font-size="12">理解目标，生成计划</text>
+    <circle class="mint" cx="164" cy="26" r="5"/>
+  </g>
+  <g transform="translate(286 178)">
+    <rect class="paper" width="190" height="106" rx="10"/>
+    <text class="quiet" x="18" y="26" font-size="11" letter-spacing="1.5">02 / TOOLS</text>
+    <text class="ink" x="18" y="57" font-size="20" font-weight="700">工具系统</text>
+    <text class="muted" x="18" y="82" font-size="12">搜索、代码、浏览器</text>
+    <circle class="amber" cx="164" cy="26" r="5"/>
+  </g>
+  <g transform="translate(530 178)">
+    <rect class="paper" width="190" height="106" rx="10"/>
+    <text class="quiet" x="18" y="26" font-size="11" letter-spacing="1.5">03 / WORLD</text>
+    <text class="ink" x="18" y="57" font-size="20" font-weight="700">真实世界</text>
+    <text class="muted" x="18" y="82" font-size="12">结果、权限与责任</text>
+    <circle class="mint" cx="164" cy="26" r="5"/>
+  </g>
+
+  <path class="signal" d="M232 231H276M476 231H520" fill="none" stroke-width="2" stroke-dasharray="3 7"/>
+  <path class="amber-line" d="M625 300v62" fill="none" stroke-width="2" stroke-dasharray="3 7"/>
+  <path class="signal" d="M625 362H438" fill="none" stroke-width="2" stroke-dasharray="3 7"/>
+  <circle class="node" cx="625" cy="231" r="9" stroke-width="2"/>
+  <circle class="node" cx="625" cy="362" r="9" stroke-width="2"/>
+  <circle class="node" cx="438" cy="362" r="9" stroke-width="2"/>
+
+  <rect class="paper" x="42" y="344" width="330" height="112" rx="10"/>
+  <text class="quiet" x="62" y="373" font-size="11" letter-spacing="1.5">04 / HUMAN LOOP</text>
+  <text class="ink" x="62" y="404" font-size="20" font-weight="700">人仍在回路里</text>
+  <text class="muted" x="62" y="430" font-size="12">审核关键节点，保留权限边界</text>
+  <path class="amber-line" d="M334 400h22" stroke-width="3"/>
+  <path class="amber-line" d="M345 389v22" stroke-width="3"/>
+
+  <rect class="soft" x="438" y="344" width="282" height="112" rx="10"/>
+  <text class="mint" x="462" y="374" font-size="11" letter-spacing="1.5">ARCHIVE INDEX</text>
+  <text class="ink" x="462" y="404" font-size="18" font-weight="700">可验证 · 可回滚 · 可追责</text>
+  <text class="muted" x="462" y="430" font-size="12">这三件事决定“能做事”能否落地</text>
+  <text class="quiet" x="42" y="504" font-size="11">AI ERA / SIGNAL ARCHIVE</text>
+  <text class="quiet" x="758" y="504" font-size="11" text-anchor="end">01—04</text>
+</svg>

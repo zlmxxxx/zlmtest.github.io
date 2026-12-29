@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="AI 智能体工作循环：思考规划、执行行动、观察结果、更新记忆，并调用外部工具">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .panel { fill: #151821; stroke: #2a2e3a; } .node { fill: #151821; stroke: #818cf8; stroke-opacity: .7; }
-    .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; } .ac { fill: #818cf8; } .ac2 { fill: #22d3ee; }
-    .arc { stroke: #818cf8; } .ln { stroke: #3a3f4d; } .ring { stroke: #818cf8; stroke-opacity: .15; }
-    .g1 { stop-color: #818cf8; } .g2 { stop-color: #22d3ee; }
+    .bg { fill: #101816; } .panel { fill: #17231f; stroke: #354a42; } .node { fill: #17231f; stroke: #8ce6c5; stroke-opacity: .7; }
+    .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; } .ac { fill: #8ce6c5; } .ac2 { fill: #e9ad67; }
+    .arc { stroke: #8ce6c5; } .ln { stroke: #47645a; } .ring { stroke: #8ce6c5; stroke-opacity: .15; }
+    .g1 { stop-color: #8ce6c5; } .g2 { stop-color: #e9ad67; }
     @media (prefers-color-scheme: light) {
       .bg { fill: #ffffff; } .panel { fill: #f6f6f8; stroke: #e4e4e7; } .node { fill: #ffffff; stroke: #4f46e5; stroke-opacity: .6; }
-      .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; } .ac { fill: #4f46e5; } .ac2 { fill: #0891b2; }
+      .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71847b; } .ac { fill: #4f46e5; } .ac2 { fill: #0891b2; }
       .arc { stroke: #4f46e5; } .ln { stroke: #d4d4d8; } .ring { stroke: #4f46e5; stroke-opacity: .12; }
       .g1 { stop-color: #4f46e5; } .g2 { stop-color: #0891b2; }
     }
