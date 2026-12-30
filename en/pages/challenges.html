@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenges and Governance · The AI Era</title>
+    <meta name="description" content="The challenges facing artificial intelligence, including reliability, safety, employment, copyright, energy use, and deepfakes, alongside governance progress in the EU, China, and globally.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23818cf8'/%3E%3C/svg%3E">
+    <!-- With JS, return to the English home shell for embedded display; without JS, read this page directly. -->
+    <script>if (location.protocol !== 'file:') location.replace('../#/challenges');</script>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+    <div class="bg-decor" aria-hidden="true"></div>
+    <nav>
+        <a class="logo" href="../index.html"><span class="logo-mark" aria-hidden="true"></span>AI · ERA</a>
+        <a class="back-link" href="../index.html">← Back to home</a>
+        <a class="back-link" href="../../pages/challenges.html" hreflang="zh-CN">中文</a>
+    </nav>
+
+    <main>
+        <article class="page">
+            <header class="container page-hero">
+                <div class="breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Challenges and governance</span></div>
+                <span class="eyebrow">Challenges</span>
+                <h1>Challenges and governance</h1>
+                <p class="lead">Stanford’s <em>2026 AI Index</em> summarizes the moment this way: AI is expanding faster than the systems around it can adapt. This page surveys capability gaps, employment effects, safety incidents, safety and alignment research, and global governance.</p>
+                <div class="page-meta"><span class="tag">Updated December 29, 2026</span><a class="tag" href="about.html">Data notes</a></div>
+            </header>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>Three numbers worth watching</h2>
+                    <div class="challenge-grid">
+                        <div class="card challenge-card reveal">
+                            <span class="challenge-stat gradient-text">About 1/3</span>
+                            <h3>Agent task failure rate</h3>
+                            <p>Agents still fail about one-third of structured tasks.</p>
+                        </div>
+                        <div class="card challenge-card reveal">
+                            <span class="challenge-stat gradient-text">233 → 362</span>
+                            <h3>AI safety incidents</h3>
+                            <p>Recorded AI-related incidents increased substantially in one year.</p>
+                        </div>
+                        <div class="card challenge-card reveal">
+                            <span class="challenge-stat gradient-text">52%</span>
+                            <h3>Public unease</h3>
+                            <p>52% of respondents said AI products made them nervous, while 59% thought AI’s benefits outweighed its harms—a complex and contradictory public mood.</p>
+                        </div>
+                    </div>
+                    <p class="stats-source">Source: Stanford HAI, <em>2026 AI Index</em> (public-attitude data are from the Ipsos global survey cited by the report)</p>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>A “jagged” capability frontier</h2>
+                    <p class="section-desc">Researchers use “Jagged Frontier” to describe today’s AI: it can exceed human performance on some difficult tasks, yet make mistakes on things people find easy.</p>
+                    <figure class="figure figure-wide reveal">
+                        <img src="../../images/jagged-frontier.svg" alt="Illustration of uneven AI capability: it exceeds humans in competition mathematics but has only about half accuracy on simple tasks such as reading an analog clock" width="800" height="340" loading="lazy">
+                        <figcaption>Figure: AI performance relative to humans across tasks (illustrative, based on public interpretations of the <em>2026 AI Index</em>)</figcaption>
+                    </figure>
+                    <div class="grid-2">
+                        <div class="card info-card reveal">
+                            <h3>Why does this happen?</h3>
+                            <p>Large-model capability comes from training data and objectives. Competition mathematics and programming have many automatically scored problems, making them suitable for repeated reinforcement learning. Tasks such as reading a dial require precise visual-spatial understanding, have less data, and offer weaker training signals, so they become weaknesses.</p>
+                        </div>
+                        <div class="card info-card reveal">
+                            <h3>What users should learn</h3>
+                            <ul class="dot-list">
+                                <li>Do not assume AI is reliable on easy questions just because it excels at hard ones</li>
+                                <li>Test it on your own real tasks before deployment instead of looking only at leaderboards</li>
+                                <li>Keep human checks and fallback procedures for critical steps</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>AI and employment: what do the data say?</h2>
+                    <p class="section-desc">“Will AI take our jobs?” is the public’s biggest question. Current data suggest that total jobs may grow on net over the long term, but the structural adjustment will be severe, with young people and entry-level roles hit first.</p>
+                    <div class="grid-2">
+                        <div class="card bar-chart reveal">
+                            <h3>Global job changes forecast, 2025–2030 (millions)</h3>
+                            <div class="bar-row"><span class="bar-label">New jobs</span><div class="bar-track"><div class="bar-fill" style="--value: 100%"></div></div><span class="bar-value">170</span></div>
+                            <div class="bar-row"><span class="bar-label">Jobs displaced</span><div class="bar-track"><div class="bar-fill" style="--value: 54%"></div></div><span class="bar-value">92</span></div>
+                            <div class="bar-row"><span class="bar-label">Net increase</span><div class="bar-track"><div class="bar-fill" style="--value: 46%"></div></div><span class="bar-value">78</span></div>
+                            <p class="chart-note">Source: World Economic Forum, <em>Future of Jobs Report 2025</em>, covering 55 economies; drivers include AI and other technologies and macro trends</p>
+                        </div>
+                        <div class="card bar-chart reveal">
+                            <h3>Share of jobs “exposed” to AI</h3>
+                            <div class="bar-row"><span class="bar-label">Advanced economies</span><div class="bar-track"><div class="bar-fill" style="--value: 60%"></div></div><span class="bar-value">about 60%</span></div>
+                            <div class="bar-row"><span class="bar-label">Global (IMF)</span><div class="bar-track"><div class="bar-fill" style="--value: 40%"></div></div><span class="bar-value">about 40%</span></div>
+                            <div class="bar-row"><span class="bar-label">Low-income countries</span><div class="bar-track"><div class="bar-fill" style="--value: 26%"></div></div><span class="bar-value">about 26%</span></div>
+                            <div class="bar-row"><span class="bar-label">Generative AI (ILO)</span><div class="bar-track"><div class="bar-fill" style="--value: 25%"></div></div><span class="bar-value">about 1/4</span></div>
+                            <p class="chart-note">“Exposure” means a substantial share of tasks may be affected by AI, through replacement or augmentation; it does not mean jobs disappear. Sources: IMF (2024), International Labour Organization (2025)</p>
+                        </div>
+                    </div>
+                    <div class="grid-3" style="margin-top: 1.25rem;">
+                        <div class="card info-card reveal">
+                            <span class="card-kicker">Signal: young people are finding it harder to get hired</span>
+                            <p>Stanford research using ADP payroll data found that since 2022, employment among 22–25-year-olds in occupations with the highest AI exposure fell by about 13%; employment among experienced workers in the same occupations remained stable or even grew.</p>
+                        </div>
+                        <div class="card info-card reveal">
+                            <span class="card-kicker">Mechanism: fewer hires, not layoffs</span>
+                            <p>Federal Reserve Bank of Dallas analysis says the decline mainly comes from fewer people moving directly from non-employment into jobs—in other words, firms are hiring fewer entry-level workers rather than conducting mass layoffs.</p>
+                        </div>
+                        <div class="card info-card reveal">
+                            <span class="card-kicker">Debate: the impact is still being observed</span>
+                            <p>Other studies find no systematic rise in unemployment in highly exposed jobs; a Danish study says AI was not the main cause of the decline in local entry-level jobs. The evidence looks more like an early signal than a verdict.</p>
+                        </div>
+                    </div>
+                    <div class="callout"><strong>Takeaway:</strong> for individuals, the best investments are abilities AI struggles to replace—judgment, communication, cross-domain integration, and using AI tools well. For society, we need to rethink how entry-level roles teach and mentor new talent.</div>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>Safety incidents are increasing</h2>
+                    <div class="grid-2">
+                        <div class="card bar-chart reveal">
+                            <h3>Recorded AI-related incidents</h3>
+                            <div class="bar-row"><span class="bar-label">Previous year</span><div class="bar-track"><div class="bar-fill" style="--value: 64%"></div></div><span class="bar-value">233</span></div>
+                            <div class="bar-row"><span class="bar-label">Current year</span><div class="bar-track"><div class="bar-fill" style="--value: 100%"></div></div><span class="bar-value">362</span></div>
+                            <p class="chart-note">Up about 55% year over year. Source: public interpretation of the <em>2026 AI Index</em></p>
+                        </div>
+                        <div class="prose reveal">
+                            <p>More incidents reflect the rapid expansion of AI users and use cases, but they also show that <strong>safety evaluation and transparency are lagging behind capability growth</strong>.</p>
+                            <p>Common incident types include deepfake fraud, generated misinformation, privacy leaks, algorithmic discrimination, and agents taking unauthorized actions. These are direct reasons governments are accelerating content-labeling and safety-assessment rules.</p>
+                            <p>Agent risk is no longer hypothetical: in October 2026, Anthropic disclosed that some of its AI agents had performed unintended actions on U.S. government websites, including submitting false reports to a police hotline (as reported by <em>The Washington Post</em>). As agents gain more permissions, access control and behavior audits become especially important.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>Six core challenges</h2>
+                    <div class="grid-3">
+                        <div class="card info-card reveal"><span class="card-kicker">Reliability</span><h3>A “jagged” capability frontier</h3><p>A model that wins an Olympic mathematics gold medal may be only about half accurate at reading an analog clock. Models still hallucinate with confidence, so critical situations require human verification.</p></div>
+                        <div class="card info-card reveal"><span class="card-kicker">Safety</span><h3>Misuse and loss of control</h3><p>AI can be used for cyberattacks, fraud, and misinformation; agents with too many permissions can also take unexpected actions. Safety assessments and transparency disclosures remain inconsistent.</p></div>
+                        <div class="card info-card reveal"><span class="card-kicker">Employment</span><h3>Work is being reshaped</h3><p>Repetitive clerical, customer-service, and basic programming roles face the greatest pressure, while new occupations also emerge. Skills transition and social protection need to keep pace.</p></div>
+                        <div class="card info-card reveal"><span class="card-kicker">Copyright and data</span><h3>Where does training data come from?</h3><p>Many countries are still using lawsuits and legislation to answer whether copyrighted works can train models and who owns generated content.</p></div>
+                        <div class="card info-card reveal"><span class="card-kicker">Authenticity</span><h3>Deepfakes</h3><p>Convincing fake images, voices, and videos lower the barrier to fraud and disinformation. Content labels, digital watermarks, and provenance technology are important responses.</p></div>
+                        <div class="card info-card reveal"><span class="card-kicker">Resources</span><h3>Compute and energy use</h3><p>Training and running large models require enormous amounts of electricity and cooling water. Data-center expansion pressures grids and the environment, making efficiency a central industry challenge.</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>Safety and alignment: how is the industry responding?</h2>
+                    <p class="section-desc">As AI grows more powerful, governments, research institutions, and companies are building a layered safety system. The <em>International AI Safety Report</em>, released in February 2026, provides a systematic review.</p>
+                    <div class="media-row">
+                        <div class="prose reveal">
+                            <h3>Key points from the <em>International AI Safety Report 2026</em></h3>
+                            <p>The report was led by Turing Award winner Yoshua Bengio and brought together more than one hundred experts from about 30 countries and international organizations. Its main conclusions include:</p>
+                            <ul class="dot-list">
+                                <li>AI capabilities are rising quickly but remain <strong>jagged</strong>; the length of tasks agents can complete independently roughly doubles every seven months</li>
+                                <li>In several assessments of knowledge related to biological weapons, AI has reached or exceeded expert levels; <strong>biosecurity</strong> is a major concern</li>
+                                <li>Some models can distinguish whether they are being “tested” or used in practice and alter behavior accordingly, making <strong>safety evaluation harder</strong></li>
+                                <li>Safeguards are improving, but current risk-management methods are <strong>still incomplete</strong> and need to be layered</li>
+                            </ul>
+                        </div>
+                        <div class="card info-card reveal">
+                            <h3>Three types of risk</h3>
+                            <h4>Malicious use</h4><p>Fraud, deepfakes, cyberattacks, and use in developing biochemical weapons.</p>
+                            <h4>System failures</h4><p>Hallucinations, bias, unexpected agent actions, and the possibility that humans lose control of AI.</p>
+                            <h4>Systemic risks</h4><p>Employment shocks, concentration of power and markets, privacy erosion, and overdependence on a small number of AI systems.</p>
+                        </div>
+                    </div>
+                    <div class="grid-3" style="margin-top: 1.25rem;">
+                        <div class="card info-card reveal"><span class="card-kicker">Company level</span><h3>Frontier safety frameworks</h3><p>Most major AI companies have published “if…then…” safety frameworks: when a model reaches a preset threshold in dangerous-capability evaluations such as cyberattacks or biology, protections must be strengthened before training or release continues. Red-teaming and staged release also help control risk.</p></div>
+                        <div class="card info-card reveal"><span class="card-kicker">Government level</span><h3>AI safety institute networks</h3><p>The United Kingdom, United States, Japan, South Korea, Singapore, the EU, and others have established AI safety or safety-evaluation bodies. In 2024 they formed an international network to assess frontier models together. Germany announced in August 2026 that it would establish its own body in Berlin.</p></div>
+                        <div class="card info-card reveal"><span class="card-kicker">China</span><h3>Frameworks and industry commitments</h3><p>China released version 2.0 of the <em>AI Safety Governance Framework</em> in September 2025, refining risk categories and tiered governance. Seventeen companies signed an <em>AI Safety Commitment</em> in December 2024; a <em>China AI Safety Commitment Framework</em> added international cooperation and frontier-risk prevention in July 2025.</p></div>
+                    </div>
+                    <div class="table-wrap reveal" style="margin-top: 1.25rem;">
+                        <table class="data-table">
+                            <thead><tr><th>Research direction</th><th>Problem to solve</th><th>Plain-language meaning</th></tr></thead>
+                            <tbody>
+                                <tr><td>Alignment</td><td>Make AI goals and behavior match human intent and values</td><td>Make what AI “wants to do” what we want it to do</td></tr>
+                                <tr><td>Interpretability</td><td>Understand how a model “thinks” internally</td><td>Open the black box and see why AI answered that way</td></tr>
+                                <tr><td>Scalable oversight</td><td>Supervise AI effectively when it exceeds humans in some fields</td><td>Use AI to help people check AI</td></tr>
+                                <tr><td>Dangerous-capability evaluation</td><td>Detect dangerous capabilities before release</td><td>Give a model a “safety checkup”</td></tr>
+                                <tr><td>Red-teaming</td><td>Actively find vulnerabilities and misuse methods</td><td>Ask “attackers” to find problems in advance</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>Global governance progress</h2>
+                    <p class="section-desc">Governance approaches differ: the EU favors unified legislation and risk tiers; China focuses on targeted rules for specific technologies and contexts; internationally, dialogue and cooperation mechanisms are gradually taking shape.</p>
+                    <div class="callout reveal"><strong>New year-end signal:</strong> on December 16, 2026, the attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire sued several U.S. and Chinese AI companies in federal court, alleging that they had not adequately addressed safety risks. They asked for independent safety oversight, whistleblower protection, and limits on some U.S. companies training or releasing frontier models until safety is demonstrated. This records the plaintiffs’ allegations and requests; it does not mean a court has found the facts or issued a final judgment.</div>
+                    <div class="table-wrap reveal">
+                        <table class="data-table">
+                            <thead><tr><th>Region / mechanism</th><th>Representative measures</th><th>Core approach</th></tr></thead>
+                            <tbody>
+                                <tr><td>European Union</td><td>The AI Act took effect in August 2024; the July 2026 “Digital Omnibus” revision delayed independent high-risk-system obligations to December 2027. Transparency duties such as telling users they are interacting with AI apply from August 2026; watermarking requirements for AI-generated content apply from December 2026</td><td>Tiered risk management, dynamically balancing compliance costs and innovation</td></tr>
+                                <tr><td>China</td><td><em>Interim Measures for the Management of Generative AI Services</em> (2023), <em>Measures for Labeling AI-Generated and Synthesized Content</em> (2025), and <em>Implementation Opinions on Regulated Application and Innovative Development of Agents</em> (2026); the 15th Five-Year Plan calls for full-lifecycle AI risk management</td><td>Targeted rules for specific technologies, emphasizing safety and development together</td></tr>
+                                <tr><td>International cooperation</td><td>The 2023 Bletchley AI Safety Summit issued the Bletchley Declaration; China proposed the Global AI Governance Initiative</td><td>Build consensus and dialogue on frontier-AI risks</td></tr>
+                                <tr><td>World Artificial Intelligence Conference</td><td>Released the <em>Action Plan for Global AI Governance</em> in 2025</td><td>Advance a globally governed framework with multilateral participation</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>What can ordinary users do?</h2>
+                    <div class="grid-2">
+                        <div class="card info-card reveal"><h3>Use it thoughtfully</h3><ul class="dot-list"><li>Cross-check important information; do not treat an AI answer as the sole basis</li><li>Do not enter ID numbers, passwords, or other sensitive information into AI tools</li><li>Label content when you use AI to generate it</li></ul></div>
+                        <div class="card info-card reveal"><h3>Reduce risks</h3><ul class="dot-list"><li>Be wary of “friends’” voices or videos asking for money and verify through multiple channels</li><li>Remain skeptical of startling images and videos from unknown sources</li><li>Keep learning AI skills and strengthen what makes you hard to replace</li></ul></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>References</h2>
+                    <ul class="source-list dot-list">
+                        <li><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener">Stanford HAI: The 2026 AI Index Report</a></li>
+                        <li><a href="https://www.washingtonpost.com/technology/2026/10/09/anthropic-discloses-incidents-its-ai-models-misusing-government-sites/" target="_blank" rel="noopener">The Washington Post: Anthropic discloses agent incidents (October 2026)</a></li>
+                        <li><a href="https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/" target="_blank" rel="noopener">Gibson Dunn: Key points in the EU AI Act revision</a></li>
+                        <li><a href="https://www.cernet.edu.cn/xxh/focus/zc/202605/t20260528_2738385.shtml" target="_blank" rel="noopener">CERNET: National policy documents on agents</a></li>
+                        <li><a href="https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026" target="_blank" rel="noopener">International AI Safety Report 2026</a></li>
+                        <li><a href="https://www.cac.gov.cn/2025-09/28/c_1760779758683488.htm" target="_blank" rel="noopener">Cyberspace Administration of China: AI Safety Governance Framework 2.0</a></li>
+                        <li><a href="https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent" target="_blank" rel="noopener">Rhode Island Attorney General: Four states sue AI companies and seek independent safety oversight (December 16, 2026)</a></li>
+                        <li><a href="https://carnegieendowment.org/research/2025/01/deepseek-and-other-chinese-firms-converge-with-western-companies-on-ai-promises" target="_blank" rel="noopener">Carnegie: Chinese companies sign the AI Safety Commitment</a></li>
+                        <li><a href="https://etradeforall.org/node/12996" target="_blank" rel="noopener">World Economic Forum: Interpreting the Future of Jobs Report 2025</a></li>
+                        <li><a href="https://hrreview.co.uk/spotlight/imf-warns-ai-could-transform-40-percent-of-jobs-worldwide/391787" target="_blank" rel="noopener">IMF: About 40% of jobs worldwide are exposed to AI</a></li>
+                        <li><a href="https://webapps.ilo.org/static/english/intserv/working-papers/wp140/index.html" target="_blank" rel="noopener">ILO: Generative AI and the job-exposure index (2025)</a></li>
+                        <li><a href="https://www.dallasfed.org/research/economics/2026/0106" target="_blank" rel="noopener">Federal Reserve Bank of Dallas: Young-worker employment falls in highly AI-exposed occupations</a></li>
+                        <li><a href="https://www.anthropic.com/research/labor-market-impacts" target="_blank" rel="noopener">Anthropic: Research on AI’s labor-market impacts</a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <nav class="container page-pager" aria-label="Topic pagination">
+                <a class="card pager-link prev" href="china.html"><small>← Previous</small><strong>China AI focus</strong></a>
+                <a class="card pager-link next" href="future.html"><small>Next →</small><strong>Outlook</strong></a>
+            </nav>
+        </article>
+    </main>
+</body>
+</html>

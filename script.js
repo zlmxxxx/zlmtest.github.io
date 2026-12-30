@@ -1,6 +1,24 @@
 // ========== 通用 ==========
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const colorScheme = window.matchMedia('(prefers-color-scheme: light)');
+const isEnglish = /(^|\/)en(?:\/|$)/.test(location.pathname);
+const uiText = isEnglish ? {
+    openMenu: 'Open navigation menu',
+    closeMenu: 'Close navigation menu',
+    loading: 'Loading…',
+    backHome: '← Back to home',
+    notFoundTitle: 'Page not found',
+    notFoundText: 'This page does not exist or cannot be loaded right now. Return home or try again later.',
+    notFoundDocumentTitle: 'Page not found'
+} : {
+    openMenu: '打开导航菜单',
+    closeMenu: '关闭导航菜单',
+    loading: '正在载入…',
+    backHome: '← 返回首页',
+    notFoundTitle: '页面未找到',
+    notFoundText: '该页面不存在或暂时无法载入，请返回首页或稍后重试。',
+    notFoundDocumentTitle: '页面未找到'
+};
 
 function onMediaChange(query, handler) {
     // 旧版 Safari 只支持 addListener
@@ -281,7 +299,7 @@ function showMessage(title, text) {
     const a = document.createElement('a');
     a.className = 'btn btn-ghost';
     a.href = '#/';
-    a.textContent = '← 返回首页';
+    a.textContent = uiText.backHome;
     box.append(h1, p, a);
     pageView.replaceChildren(box);
     return h1;
@@ -315,7 +333,7 @@ async function renderRoute(isInitial) {
     homeView.hidden = true;
     pageView.hidden = false;
     pageView.setAttribute('aria-busy', 'true');
-    pageView.innerHTML = '<div class="container page-message"><p class="page-loading">正在载入…</p></div>';
+    pageView.innerHTML = `<div class="container page-message"><p class="page-loading">${uiText.loading}</p></div>`;
     setActiveNav(name);
     window.scrollTo({ top: 0, behavior: 'instant' });
 
@@ -336,8 +354,8 @@ async function renderRoute(isInitial) {
             location.href = pageUrl(name).href;
             return;
         }
-        document.title = `页面未找到 · ${homeTitle}`;
-        heading = showMessage('页面未找到', '该页面不存在或暂时无法载入，请返回首页或稍后重试。');
+        document.title = `${uiText.notFoundDocumentTitle} · ${homeTitle}`;
+        heading = showMessage(uiText.notFoundTitle, uiText.notFoundText);
     }
 
     pageView.removeAttribute('aria-busy');
@@ -363,7 +381,7 @@ function initNav() {
     function setMenuOpen(open) {
         links.classList.toggle('open', open);
         toggle.setAttribute('aria-expanded', String(open));
-        toggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+        toggle.setAttribute('aria-label', open ? uiText.closeMenu : uiText.openMenu);
     }
 
     toggle.addEventListener('click', () => {

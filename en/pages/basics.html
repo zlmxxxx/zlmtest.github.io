@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Basics and Terminology · The AI Era</title>
+    <meta name="description" content="Understand artificial intelligence from the ground up: the relationship between AI, machine learning, and deep learning; how large models work; thirty core terms; and common misconceptions.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23818cf8'/%3E%3C/svg%3E">
+    <!-- With JS, return to the English home shell for embedded display; without JS, read this page directly. -->
+    <script>if (location.protocol !== 'file:') location.replace('../#/basics');</script>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+    <div class="bg-decor" aria-hidden="true"></div>
+    <nav>
+        <a class="logo" href="../index.html"><span class="logo-mark" aria-hidden="true"></span>AI · ERA</a>
+        <a class="back-link" href="../index.html">← Back to home</a>
+        <a class="back-link" href="../../pages/basics.html" hreflang="zh-CN">中文</a>
+    </nav>
+
+    <main>
+        <article class="page">
+            <header class="container page-hero">
+                <div class="breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><span>AI basics and terminology</span></div>
+                <span class="eyebrow">Basics</span>
+                <h1>AI basics and terminology</h1>
+                <p class="lead">No technical background required. By the end of this page, you will understand the basic concepts of AI, how large models are “trained,” and the technical terms that appear most often in the news.</p>
+                <div class="page-meta"><span class="tag">Updated December 29, 2026</span><a class="tag" href="about.html">Data notes</a></div>
+            </header>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>How are AI, machine learning, and deep learning related?</h2>
+                    <p class="section-desc">They are nested layers, like Russian dolls: deep learning is part of machine learning, and machine learning is part of artificial intelligence.</p>
+                    <div class="media-row">
+                        <div class="prose reveal">
+                            <h3>Artificial intelligence (AI): the biggest circle</h3>
+                            <p>A broad term for any technology that makes machines behave “intelligently.” Early AI relied mainly on human-written rules, such as “if the temperature is above 38.5°C and there is a cough, flu is possible”—an expert system.</p>
+                            <h3>Machine learning: letting machines find patterns</h3>
+                            <p>Instead of writing every rule, give a machine many examples and let it summarize the patterns. Show it hundreds of thousands of labeled emails, for example, and it can learn to identify spam.</p>
+                            <h3>Deep learning: the star of today’s AI</h3>
+                            <p>A machine-learning method that uses multilayer neural networks. More layers can capture more complex patterns. Large language models, facial recognition, and voice assistants are all built on deep learning.</p>
+                        </div>
+                        <figure class="figure reveal">
+                            <img src="../../images/ai-ml-dl.svg" alt="Illustration of the nested relationship between artificial intelligence, machine learning, and deep learning" width="800" height="420" loading="lazy">
+                            <figcaption>Figure: the nested relationship between AI, machine learning, and deep learning</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>How does a large model “write” text?</h2>
+                    <p class="section-desc">However fluent an AI answer sounds, its basic action is just one thing: predict the most likely next token based on the text that came before.</p>
+                    <figure class="figure figure-wide reveal">
+                        <img src="../../images/tokens.svg" alt="How a large model processes text: split it into tokens, then predict the probability of the next token" width="800" height="320" loading="lazy">
+                        <figcaption>Figure: the complete process from splitting text into tokens to predicting the next one (probabilities are illustrative)</figcaption>
+                    </figure>
+                    <div class="grid-3">
+                        <div class="card info-card reveal">
+                            <span class="card-kicker">Why does it know so much?</span>
+                            <p>To predict the next word accurately, the model must absorb grammar, common sense, facts, and even reasoning patterns during training. The better its predictions, the more knowledge it has learned.</p>
+                        </div>
+                        <div class="card info-card reveal">
+                            <span class="card-kicker">Why does it make things up?</span>
+                            <p>The model chooses the next word that “looks most reasonable”; it does not verify facts. For obscure questions, it may invent a fluent but wrong answer—this is a “hallucination.”</p>
+                        </div>
+                        <div class="card info-card reveal">
+                            <span class="card-kicker">Why is pricing based on tokens?</span>
+                            <p>Every token the model reads or generates consumes computation. A Chinese character is roughly one token, so longer inputs and longer answers cost more.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>How is a large model “made”?</h2>
+                    <p class="section-desc">From a pile of parameters to the AI assistant on your phone, the process usually has four stages.</p>
+                    <figure class="figure figure-wide reveal">
+                        <img src="../../images/llm-training.svg" alt="Four-stage large-model training flow: pre-training, instruction tuning, alignment and reinforcement learning, deployment and tools" width="800" height="300" loading="lazy">
+                        <figcaption>Figure: the four stages of large-model training</figcaption>
+                    </figure>
+                    <div class="prose reveal">
+                        <p><strong>Pre-training</strong> is like making the model “read everything”: it reads internet text, books, and code to learn language and world knowledge. This consumes most of the compute and can require tens of thousands of GPUs running for months.</p>
+                        <p><strong>Instruction tuning</strong> is “on-the-job preparation”: human-written question-and-answer examples teach the model to follow instructions and answer in a requested format. Only after this step does it become a “conversation assistant” rather than a “text completer.”</p>
+                        <p><strong>Alignment and reinforcement learning</strong> are like an “internship assessment”: human preferences or automatically verifiable results, such as whether a math answer is correct, provide scores. Good behavior is reinforced and harmful content suppressed. A reasoning model’s “deep thinking” ability is developed mainly at this stage.</p>
+                        <p><strong>Deployment and tools</strong> are “starting the job”: search, code execution, and enterprise data are connected, safety filters are added, and the model becomes a product you can use every day.</p>
+                    </div>
+                    <div class="callout"><strong>One key idea:</strong> a large model fundamentally predicts the most likely next token from context; it does not “look up a database.” This explains both its broad knowledge and its tendency to invent plausible but incorrect answers.</div>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>Core glossary</h2>
+                    <p class="section-desc">Grouped by topic, these are the 30 concepts most often used in news and products.</p>
+                    <dl class="glossary">
+                        <div class="card term reveal"><dt>Neural network<small>Neural Network</small></dt><dd>A computing structure inspired by the brain, made of many connected “neurons” that learn by adjusting the strength of their connections.</dd></div>
+                        <div class="card term reveal"><dt>Parameters<small>Parameters</small></dt><dd>Learnable values in a neural network, which can be understood as the model’s “memory capacity.” Large models often have billions or trillions of parameters.</dd></div>
+                        <div class="card term reveal"><dt>Transformer</dt><dd>A neural-network architecture proposed in 2017. Its core is the “attention mechanism,” which can consider relationships among all words in a sentence at once and forms the common foundation of large models.</dd></div>
+                        <div class="card term reveal"><dt>Large language model<small>LLM</small></dt><dd>A language model trained on massive text collections with a very large number of parameters. It can understand and generate natural language, write code, and reason.</dd></div>
+                        <div class="card term reveal"><dt>Token<small>Token</small></dt><dd>The smallest unit of text processed by a model. A Chinese character or a fragment of an English word is roughly one token. Billing and length limits are calculated in tokens.</dd></div>
+                        <div class="card term reveal"><dt>Context window<small>Context Window</small></dt><dd>The maximum number of tokens the model can “see” in one request, determining how long a document or conversation it can handle.</dd></div>
+                        <div class="card term reveal"><dt>Pre-training<small>Pre-training</small></dt><dd>Large-scale training on massive general-purpose data that gives a model general capabilities and is usually the most expensive stage.</dd></div>
+                        <div class="card term reveal"><dt>Fine-tuning<small>Fine-tuning</small></dt><dd>Continuing to train a pre-trained model on a small amount of specialized data so it adapts to a particular task or industry.</dd></div>
+                        <div class="card term reveal"><dt>RLHF<small>Reinforcement learning from human feedback</small></dt><dd>People rank and score model answers, then reinforcement learning makes the model better match human preferences. It is key to making an assistant polite and rule-following.</dd></div>
+                        <div class="card term reveal"><dt>Prompt<small>Prompt</small></dt><dd>The instruction or question a user gives a model. A clear goal, background, and format request can substantially improve answer quality.</dd></div>
+                        <div class="card term reveal"><dt>Hallucination<small>Hallucination</small></dt><dd>When a model confidently generates content that is untrue or unsupported, such as invented papers or data. Verify important information.</dd></div>
+                        <div class="card term reveal"><dt>RAG<small>Retrieval-augmented generation</small></dt><dd>Retrieve relevant material from a knowledge base first, then have the model answer from that material. This can reduce hallucinations and is common in enterprise knowledge assistants.</dd></div>
+                        <div class="card term reveal"><dt>Reasoning model<small>Reasoning Model</small></dt><dd>A model that performs a longer “thinking” process before answering and is good at problems requiring multiple steps, such as mathematics and programming.</dd></div>
+                        <div class="card term reveal"><dt>Chain of thought<small>Chain of Thought</small></dt><dd>Having a model write its reasoning step by step can improve accuracy on complex problems and forms the basis of reasoning models.</dd></div>
+                        <div class="card term reveal"><dt>Test-time compute<small>Test-time Compute</small></dt><dd>Spend more computation while answering—think longer or try more approaches—to obtain better results.</dd></div>
+                        <div class="card term reveal"><dt>AI agent<small>AI Agent</small></dt><dd>An AI system that can plan independently, call tools, and execute multi-step tasks. Its goal is to “finish the job,” not just answer a question.</dd></div>
+                        <div class="card term reveal"><dt>Tool use<small>Tool Use</small></dt><dd>A model calls external capabilities as needed, such as web search, code execution, database queries, or software operation.</dd></div>
+                        <div class="card term reveal"><dt>MCP<small>Model Context Protocol</small></dt><dd>An open standard that lets AI applications connect to data sources and tools in a unified way, often called AI’s “USB interface.”</dd></div>
+                        <div class="card term reveal"><dt>Multimodal<small>Multimodal</small></dt><dd>The ability to process several forms of information at once, including text, images, audio, and video.</dd></div>
+                        <div class="card term reveal"><dt>Diffusion model<small>Diffusion Model</small></dt><dd>A method that generates images or video from random noise by gradually “denoising” it. It powers much of today’s AI image and video generation.</dd></div>
+                        <div class="card term reveal"><dt>Mixture of experts<small>MoE</small></dt><dd>A model contains several “expert” subnetworks and activates only some for each input, reducing computation while retaining capability.</dd></div>
+                        <div class="card term reveal"><dt>Distillation<small>Distillation</small></dt><dd>Train a small model on a large model’s outputs so it gains similar capabilities at lower cost.</dd></div>
+                        <div class="card term reveal"><dt>Open weights<small>Open Weights</small></dt><dd>Publish trained model parameters so anyone can download, deploy, and modify them. These are often called “open-source models.”</dd></div>
+                        <div class="card term reveal"><dt>Benchmark<small>Benchmark</small></dt><dd>A standardized test set for measuring model capability, such as contest math problems or real coding issues. A high score does not guarantee good real-world use.</dd></div>
+                        <div class="card term reveal"><dt>Alignment<small>Alignment</small></dt><dd>Research and engineering that make AI goals and behavior match human intent and values. It is a core AI-safety topic.</dd></div>
+                        <div class="card term reveal"><dt>Embodied AI<small>Embodied AI</small></dt><dd>AI with a physical body, such as a robot, that can perceive and act in the real world.</dd></div>
+                        <div class="card term reveal"><dt>VLA model<small>Vision–language–action</small></dt><dd>A model that turns visual scenes and language instructions directly into robot actions, a key technology for embodied intelligence.</dd></div>
+                        <div class="card term reveal"><dt>World model<small>World Model</small></dt><dd>A model that simulates and predicts how the physical world changes internally, for robot training, autonomous driving, and video generation.</dd></div>
+                        <div class="card term reveal"><dt>Compute<small>Compute</small></dt><dd>The computing capacity needed to train and run AI, supplied mainly by GPUs and other AI chips. It is a core resource for AI development.</dd></div>
+                        <div class="card term reveal"><dt>AGI<small>Artificial general intelligence</small></dt><dd>AI that reaches or exceeds human performance on most cognitive tasks. There is no agreed definition, and it has not been achieved.</dd></div>
+                    </dl>
+                </div>
+            </section>
+
+            <section class="page-section">
+                <div class="container">
+                    <h2>Common misconceptions</h2>
+                    <div class="faq">
+                        <details class="card reveal">
+                            <summary>Does AI already have self-awareness?</summary>
+                            <p>There is no scientific evidence that current AI has consciousness or emotions. It can discuss feelings fluently because it learned from large amounts of human-written text about them, not because it actually “feels.”</p>
+                        </details>
+                        <details class="card reveal">
+                            <summary>Is everything AI says correct?</summary>
+                            <p>No. Large models hallucinate, especially about obscure knowledge, recent events, precise figures, and citations. For important health, legal, or financial decisions, rely on authoritative sources.</p>
+                        </details>
+                        <details class="card reveal">
+                            <summary>Does more parameters always mean a better model?</summary>
+                            <p>Not necessarily. Data quality, training methods, post-training, and inference strategies matter too. Many smaller models now outperform older larger models on specific tasks through distillation and optimization.</p>
+                        </details>
+                        <details class="card reveal">
+                            <summary>Will AI make most people unemployed?</summary>
+                            <p>AI is more likely to change “what work contains” before directly eliminating “jobs”: repetitive tasks are automated while people focus more on judgment, communication, and creativity. The transition will still cause real disruption, requiring both individual learning and social protection.</p>
+                        </details>
+                        <details class="card reveal">
+                            <summary>How should an ordinary person start learning AI?</summary>
+                            <p>Start by using it: choose a mainstream AI assistant and apply it to everyday writing, learning, and organizing. Once comfortable, learn prompting techniques, then explore programming and machine-learning fundamentals if interested.</p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <nav class="container page-pager" aria-label="Topic pagination">
+                <a class="card pager-link prev" href="future.html"><small>← Previous</small><strong>Outlook</strong></a>
+                <a class="card pager-link next" href="stats.html"><small>Back to the start →</small><strong>Data insights</strong></a>
+            </nav>
+        </article>
+    </main>
+</body>
+</html>

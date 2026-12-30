@@ -703,10 +703,19 @@ footer a:hover {
     text-decoration: none;
 }
 
-.stats-source a:hover,
-.prose a:hover,
-.source-list a:hover {
-    text-decoration: underline;
+.nav-links a[hreflang="en"],
+.language-switch {
+    color: var(--accent-2) !important;
+    font-size: .78rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 3px;
+    padding: .15rem .45rem;
+}
+
+.language-switch:hover,
+.nav-links a[hreflang="en"]:hover {
+    color: var(--accent) !important;
+    border-color: var(--accent);
 }
 
 .nav-links a[aria-current="page"] {

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The AI Era · Development and Future Outlook</title>
+    <meta name="description" content="Verified through December 29, 2026: advances in artificial intelligence, including reasoning models, AI agents, embodied intelligence, and open-weight models, with a review of seven decades of development and a look ahead based on public reports.">
+    <meta name="theme-color" content="#08090c" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23818cf8'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E">
+    <!-- Mark JS as available so the hide-then-reveal animation is enabled only when scripts run. -->
+    <script>document.documentElement.classList.add('js');</script>
+    <!-- Load the shared stylesheet. -->
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="bg-decor" aria-hidden="true"></div>
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation links point to standalone subpages; JS rewrites them to #/routes inside this shell. -->
+    <nav>
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"></span>AI · ERA</a>
+        <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/stats.html">Data</a></li>
+            <li><a href="pages/timeline.html">Milestones</a></li>
+            <li><a href="pages/technology.html">Technology</a></li>
+            <li><a href="pages/compute.html">Compute</a></li>
+            <li><a href="pages/industries.html">Applications</a></li>
+            <li><a href="pages/china.html">China AI</a></li>
+            <li><a href="pages/challenges.html">Challenges</a></li>
+            <li><a href="pages/future.html">Outlook</a></li>
+            <li><a href="pages/basics.html">Basics</a></li>
+            <li><a href="../index.html" hreflang="zh-CN">中文</a></li>
+        </ul>
+    </nav>
+
+    <main id="app">
+        <!-- Home view -->
+        <div id="home-view">
+            <!-- Hero section -->
+            <section class="hero" id="home">
+                <div class="container hero-content">
+                    <div class="hero-copy">
+                        <div class="badge"><span class="badge-dot" aria-hidden="true"></span>Content verified through December 29, 2026</div>
+                        <p class="hero-kicker">AI / SIGNAL ARCHIVE</p>
+                        <h1>AI is moving from “conversation”<br>to <span class="gradient-text">“execution”</span></h1>
+                        <p>Long-horizon agents, real-time computer use, and more efficient specialized models are bringing artificial intelligence out of the chat window and into real workflows and the physical world.</p>
+                        <div class="hero-actions">
+                            <a href="#topics" class="btn btn-primary">Explore topics</a>
+                            <a href="pages/basics.html" class="btn btn-ghost">Start with the basics</a>
+                        </div>
+                    </div>
+                    <figure class="hero-figure">
+                        <img src="../images/signal-archive.svg" alt="Illustration of an AI signal archive: a large model, tool systems, the real world, and human review together form an executable AI system" width="800" height="540">
+                        <figcaption>A deployable AI system always includes tools, boundaries, and human judgment.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- Key data -->
+            <section id="overview">
+                <div class="container">
+                    <div class="section-title">
+                        <span class="eyebrow">By the numbers</span>
+                        <h2>Key AI figures for 2026</h2>
+                        <p>Shown at the latest available date for each metric; unpublished full-year figures are not presented as actual values</p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="card stat-card reveal">
+                            <span class="stat-scope">Global · H1 2026</span><div class="stat-number"><span class="stat-value" data-target="430">430</span><span class="stat-unit">USD billion</span></div>
+                            <div class="stat-label">AI venture investment (EY methodology), already exceeding approximately $254 billion for all of 2025</div>
+                        </div>
+                        <div class="card stat-card reveal">
+                            <span class="stat-scope">China · through June 2026</span><div class="stat-number"><span class="stat-value" data-target="700">700</span><span class="stat-unit">million+</span></div>
+                            <div class="stat-label">Generative AI users, with adoption above 50% (CNNIC does not specify the denominator)</div>
+                        </div>
+                        <div class="card stat-card reveal">
+                            <span class="stat-scope">China · through June 2026</span><div class="stat-number"><span class="stat-value" data-target="2185">2,185</span><span class="stat-unit">EFLOPS</span></div>
+                            <div class="stat-label">Intelligent computing capacity, up 177% year over year</div>
+                        </div>
+                        <div class="card stat-card reveal">
+                            <span class="stat-scope">Global · H1 2026</span><div class="stat-number"><span class="stat-value" data-target="22000">22,000</span><span class="stat-unit">units+</span></div>
+                            <div class="stat-label">Humanoid robot shipments, nearly tripling year over year (Counterpoint shipment methodology)</div>
+                        </div>
+                    </div>
+                    <p class="stats-source">Sources: EY; CNNIC, <em>Generative Artificial Intelligence Application Development Report (2026)</em>; Ministry of Industry and Information Technology; Counterpoint Research · <a href="pages/stats.html">See the full data →</a></p>
+                </div>
+            </section>
+
+            <!-- Highlights -->
+            <section id="highlights">
+                <div class="container">
+                    <div class="section-title">
+                        <span class="eyebrow">Highlights</span>
+                        <h2>Three keywords for December</h2>
+                        <p>Start with these three ideas to understand the year-end AI landscape</p>
+                    </div>
+                    <div class="challenge-grid">
+                        <div class="card challenge-card reveal">
+                            <span class="challenge-stat gradient-text">Agents</span>
+                            <h3>From answering questions to completing tasks</h3>
+                            <p>AI is shifting from answering questions to calling tools, operating software, and executing long-horizon tasks. On December 14, DeepSeek’s V4.1-Flash-1214 update strengthened long-horizon tasks and CUA computer use, while OpenAI released Skydive for real-time desktop operation.</p>
+                        </div>
+                        <div class="card challenge-card reveal">
+                            <span class="challenge-stat gradient-text">Efficiency first</span>
+                            <h3>From parameter counts to cost and context</h3>
+                            <p>Model competition is shifting from parameter scale to inference efficiency, cost, and specialized contexts. A December Xinhua review noted that many vendors were iterating along an “efficiency first, specialization” path in November.</p>
+                        </div>
+                        <div class="card challenge-card reveal">
+                            <span class="challenge-stat gradient-text">Infrastructure</span>
+                            <h3>Agent workflows are pulling general compute</h3>
+                            <p>On December 14, Cloudflare announced a seven-year agreement worth more than $8.6 billion with an unnamed U.S. AI company, including $7.9 billion for CPU computing infrastructure. The company said large-scale Agent workflows require CPU and cloud-service support.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Agent explainer -->
+            <section id="agent-explainer">
+                <div class="container">
+                    <div class="section-title">
+                        <span class="eyebrow">Explainer</span>
+                        <h2>AI agents in one diagram</h2>
+                        <p>How does the hottest term of 2026 actually work?</p>
+                    </div>
+                    <div class="media-row">
+                        <div class="prose reveal">
+                            <p>Yesterday’s AI assistants were like a <strong>consultant who could only answer questions</strong>: you asked, it answered, and you still did the actual work.</p>
+                            <p>An agent is more like an <strong>assistant who can handle things independently</strong>. It uses a large model as its “brain,” breaks a goal into steps, then calls tools such as search, code execution, browsers, and enterprise systems. It observes the results, revises the plan, and repeats the loop until the task is done.</p>
+                            <p>Stanford’s <em>2026 AI Index</em> shows that on a benchmark solving real GitHub issues, leading models’ success rate rose from about 60% to nearly 100% in a year; yet agents still fail about one-third of structured tasks. Therefore, <strong>human review at critical steps</strong> remains the safest practice for now.</p>
+                        </div>
+                        <figure class="figure reveal">
+                            <img src="../images/agent-loop.svg" alt="AI agent work loop: think and plan, act, observe results, update memory, and call external tools" width="800" height="420" loading="lazy">
+                            <figcaption>An agent’s “think–act–observe” loop</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Topic navigation -->
+            <section id="topics">
+                <div class="container">
+                    <div class="section-title">
+                        <span class="eyebrow">Explore</span>
+                        <h2>Explore nine in-depth topics</h2>
+                        <p>Build a systematic understanding of artificial intelligence, from fundamentals to industry structure</p>
+                    </div>
+                    <div class="topic-grid">
+                        <a class="card topic-card reveal" href="pages/stats.html">
+                            <span class="topic-index">01</span>
+                            <h3>Data insights</h3>
+                            <p>Published 2026 figures, the 2025 year in review, and the global AI landscape beyond China and the United States.</p>
+                            <span class="topic-more">Read topic →</span>
+                        </a>
+                        <a class="card topic-card reveal" href="pages/timeline.html">
+                            <span class="topic-index">02</span>
+                            <h3>Development milestones</h3>
+                            <p>From the Turing test to the agent era: five stages and more than twenty key moments.</p>
+                            <span class="topic-more">Read topic →</span>
+                        </a>
+                        <a class="card topic-card reveal" href="pages/technology.html">
+                            <span class="topic-index">03</span>
+                            <h3>Frontier technology explained</h3>
+                            <p>Capability growth and six major directions, including reasoning models, agents, and embodied intelligence.</p>
+                            <span class="topic-more">Read topic →</span>
+                        </a>
+                        <a class="card topic-card reveal" href="pages/compute.html">
+                            <span class="topic-index">04</span>
+                            <h3>Compute and energy</h3>
+                            <p>AI spending and data-center investment, power trends, China’s intelligent computing, and 2030 targets.</p>
+                            <span class="topic-more">Read topic →</span>
+                        </a>
+                        <a class="card topic-card reveal" href="pages/industries.html">
+                            <span class="topic-index">05</span>
+                            <h3>Industry applications</h3>
+                            <p>Deployment scenarios across nine industries, including healthcare, finance, manufacturing, education, and transport.</p>
+                            <span class="topic-more">Read topic →</span>
+                        </a>
+                        <a class="card topic-card reveal" href="pages/china.html">
+                            <span class="topic-index">06</span>
+                            <h3>China AI focus</h3>
+                            <p>Policy development, the large-model ecosystem, compute, and the humanoid-robot industry.</p>
+                            <span class="topic-more">Read topic →</span>
+                        </a>
+                        <a class="card topic-card reveal" href="pages/challenges.html">
+                            <span class="topic-index">07</span>
+                            <h3>Challenges and governance</h3>
+                            <p>Employment data, safety incidents, safety and alignment research, and global governance progress.</p>
+                            <span class="topic-more">Read topic →</span>
+                        </a>
+                        <a class="card topic-card reveal" href="pages/future.html">
+                            <span class="topic-index">08</span>
+                            <h3>Outlook</h3>
+                            <p>Six trend assessments and ways individuals and companies can prepare for the AI era.</p>
+                            <span class="topic-more">Read topic →</span>
+                        </a>
+                        <a class="card topic-card reveal" href="pages/basics.html">
+                            <span class="topic-index">09</span>
+                            <h3>AI basics and terminology</h3>
+                            <p>How large models work, thirty core terms, and answers to common misconceptions.</p>
+                            <span class="topic-more">Read topic →</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Subpage view: on route changes, JS loads the .page content from pages/*.html here. -->
+        <div id="page-view" hidden></div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-inner">
+            <p>© <span id="year">2026</span> AI ERA · Content verified through December 29, 2026 · <a href="pages/about.html">Data notes and update log</a></p>
+            <div class="footer-links">
+                <a href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener">2026 AI Index</a>
+                <a href="https://www.bjnews.com.cn/detail/1783412916129538.html" target="_blank" rel="noopener">MIIT WAIC press conference report</a>
+                <a href="../index.html">中文</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Load the shared script. -->
+    <script src="../script.js"></script>
+</body>
+</html>
