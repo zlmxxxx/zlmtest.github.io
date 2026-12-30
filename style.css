@@ -706,16 +706,19 @@ footer a:hover {
 .nav-links a[hreflang="en"],
 .language-switch {
     color: var(--accent-2) !important;
-    font-size: .78rem;
-    border: 1px solid var(--border-strong);
-    border-radius: 3px;
-    padding: .15rem .45rem;
+    font-size: .82rem;
+    border: 0;
+    border-radius: 0;
+    padding: .15rem .2rem;
+    background: transparent;
 }
 
 .language-switch:hover,
 .nav-links a[hreflang="en"]:hover {
     color: var(--accent) !important;
-    border-color: var(--accent);
+    border-color: transparent;
+    text-decoration: underline;
+    text-underline-offset: .25rem;
 }
 
 .nav-links a[aria-current="page"] {
