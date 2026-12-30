@@ -713,12 +713,45 @@ footer a:hover {
     background: transparent;
 }
 
-.language-switch:hover,
-.nav-links a[hreflang="en"]:hover {
+.language-menu {
+    position: relative;
+}
+.language-menu summary {
+    list-style: none;
+    cursor: pointer;
+    color: var(--accent-2);
+    font-size: .82rem;
+    padding: .15rem .2rem;
+}
+.language-menu summary::-webkit-details-marker { display: none; }
+.language-menu summary::after {
+    content: '⌄';
+    margin-left: .3rem;
+    color: var(--text-subtle);
+    font-size: .7rem;
+}
+.language-menu[open] summary,
+.language-menu summary:hover { color: var(--accent); }
+.language-options {
+    position: absolute;
+    top: calc(100% + .5rem);
+    right: 0;
+    z-index: 120;
+    min-width: 6rem;
+    padding: .25rem;
+    background: var(--nav-bg-scrolled);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .14);
+}
+.language-options a {
+    display: block;
+    padding: .35rem .55rem;
+    color: var(--text-muted) !important;
+    white-space: nowrap;
+}
+.language-options a:hover {
     color: var(--accent) !important;
-    border-color: transparent;
     text-decoration: underline;
-    text-underline-offset: .25rem;
+    text-underline-offset: .2rem;
 }
 
 .nav-links a[aria-current="page"] {
@@ -1517,12 +1550,20 @@ section { padding: 7.5rem 0; }
 }
 .hero .container {
     display: grid;
-    grid-template-columns: minmax(280px, .78fr) minmax(420px, 1.22fr);
+    grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr);
     gap: clamp(2rem, 6vw, 6rem);
     align-items: center;
 }
 .hero-content { width: 100%; }
-.hero-copy { max-width: 560px; }
+.hero-copy {
+    min-width: 0;
+    max-width: 520px;
+}
+.hero-content h1 {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    font-size: clamp(3.1rem, 5.4vw, 5.3rem);
+}
 .hero-kicker {
     margin: 0 0 1.2rem;
     color: var(--accent);
