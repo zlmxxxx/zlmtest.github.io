@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-label="AI 未来路线图：现在、1 至 3 年、3 至 10 年的发展阶段示意">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .panel { fill: #151821; stroke: #2a2e3a; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; }
-    .ac { fill: #818cf8; } .ac2 { fill: #22d3ee; } .road { stroke: #818cf8; } .dot { fill: #0d0f14; stroke: #818cf8; } .fog { fill: #818cf8; fill-opacity: .08; }
-    .g1 { stop-color: #818cf8; stop-opacity: .15; } .g2 { stop-color: #22d3ee; }
+    .bg { fill: #101816; } .panel { fill: #17231f; stroke: #354a42; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; }
+    .ac { fill: #8ce6c5; } .ac2 { fill: #e9ad67; } .road { stroke: #8ce6c5; } .dot { fill: #101816; stroke: #8ce6c5; } .fog { fill: #8ce6c5; fill-opacity: .08; }
+    .g1 { stop-color: #8ce6c5; stop-opacity: .15; } .g2 { stop-color: #e9ad67; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .panel { fill: #f6f6f8; stroke: #e4e4e7; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; }
-      .ac { fill: #4f46e5; } .ac2 { fill: #0891b2; } .road { stroke: #4f46e5; } .dot { fill: #ffffff; stroke: #4f46e5; } .fog { fill: #4f46e5; fill-opacity: .05; }
-      .g1 { stop-color: #4f46e5; stop-opacity: .15; } .g2 { stop-color: #0891b2; }
+      .bg { fill: #fbfaf5; } .panel { fill: #fbfaf5; stroke: #dce5dd; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; }
+      .ac { fill: #147d61; } .ac2 { fill: #a45f22; } .road { stroke: #147d61; } .dot { fill: #fbfaf5; stroke: #147d61; } .fog { fill: #147d61; fill-opacity: .05; }
+      .g1 { stop-color: #147d61; stop-opacity: .15; } .g2 { stop-color: #a45f22; }
     }
   </style>
   <defs>

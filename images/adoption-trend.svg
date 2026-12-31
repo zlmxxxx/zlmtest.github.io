@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-label="使用 AI 的企业组织比例：2018 至 2022 年在约 50% 至 60% 之间徘徊，2023 年 55%，2024 年 78%，2025 年 88%">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; } .ac { fill: #818cf8; } .ac2 { fill: #22d3ee; }
-    .grid { stroke: #22252e; } .line { stroke: #818cf8; } .mark { stroke: #22d3ee; } .dot { fill: #0d0f14; stroke: #818cf8; }
-    .band { fill: #818cf8; fill-opacity: .12; stroke: #818cf8; stroke-opacity: .35; } .hollow { fill: #0d0f14; stroke: #71717a; }
-    .g1 { stop-color: #818cf8; } .g0 { stop-color: #818cf8; stop-opacity: 0; }
+    .bg { fill: #101816; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; } .ac { fill: #8ce6c5; } .ac2 { fill: #e9ad67; }
+    .grid { stroke: #2d4439; } .line { stroke: #8ce6c5; } .mark { stroke: #e9ad67; } .dot { fill: #101816; stroke: #8ce6c5; }
+    .band { fill: #8ce6c5; fill-opacity: .12; stroke: #8ce6c5; stroke-opacity: .35; } .hollow { fill: #101816; stroke: #71847b; }
+    .g1 { stop-color: #8ce6c5; } .g0 { stop-color: #8ce6c5; stop-opacity: 0; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; } .ac { fill: #4f46e5; } .ac2 { fill: #0891b2; }
-      .grid { stroke: #ececef; } .line { stroke: #4f46e5; } .mark { stroke: #0891b2; } .dot { fill: #ffffff; stroke: #4f46e5; }
-      .band { fill: #4f46e5; fill-opacity: .08; stroke: #4f46e5; stroke-opacity: .3; } .hollow { fill: #ffffff; stroke: #a1a1aa; }
-      .g1 { stop-color: #4f46e5; } .g0 { stop-color: #4f46e5; stop-opacity: 0; }
+      .bg { fill: #fbfaf5; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; } .ac { fill: #147d61; } .ac2 { fill: #a45f22; }
+      .grid { stroke: #ececef; } .line { stroke: #147d61; } .mark { stroke: #a45f22; } .dot { fill: #fbfaf5; stroke: #147d61; }
+      .band { fill: #147d61; fill-opacity: .08; stroke: #147d61; stroke-opacity: .3; } .hollow { fill: #fbfaf5; stroke: #a9b9b0; }
+      .g1 { stop-color: #147d61; } .g0 { stop-color: #147d61; stop-opacity: 0; }
     }
   </style>
   <defs>

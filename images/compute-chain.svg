@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img" aria-label="AI 基础设施链条：电力、数据中心、AI 芯片与模型训练，以及各环节的关键数字">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .panel { fill: #151821; stroke: #2a2e3a; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; }
-    .ac { fill: #818cf8; } .ac2 { fill: #22d3ee; } .warm { fill: #fbbf24; } .ln { stroke: #52525b; } .icon { stroke: #818cf8; }
+    .bg { fill: #101816; } .panel { fill: #17231f; stroke: #354a42; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; }
+    .ac { fill: #8ce6c5; } .ac2 { fill: #e9ad67; } .warm { fill: #e9ad67; } .ln { stroke: #557066; } .icon { stroke: #8ce6c5; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .panel { fill: #f6f6f8; stroke: #e4e4e7; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; }
-      .ac { fill: #4f46e5; } .ac2 { fill: #0891b2; } .warm { fill: #d97706; } .ln { stroke: #a1a1aa; } .icon { stroke: #4f46e5; }
+      .bg { fill: #fbfaf5; } .panel { fill: #fbfaf5; stroke: #dce5dd; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; }
+      .ac { fill: #147d61; } .ac2 { fill: #a45f22; } .warm { fill: #d97706; } .ln { stroke: #a9b9b0; } .icon { stroke: #147d61; }
     }
   </style>
   <defs>

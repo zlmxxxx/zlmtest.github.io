@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-label="AI 能独立完成的软件任务时长（METR 50% 时间跨度）对数坐标图：从 2019 年约 2 秒增长到 2026 年约 12 至 20 小时">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; } .ac { fill: #818cf8; } .ac2 { fill: #22d3ee; }
-    .grid { stroke: #22252e; } .trend { stroke: #818cf8; } .trend2 { stroke: #22d3ee; } .dot { fill: #0d0f14; stroke: #818cf8; } .ceil { stroke: #fbbf24; } .ceilt { fill: #fbbf24; }
+    .bg { fill: #101816; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; } .ac { fill: #8ce6c5; } .ac2 { fill: #e9ad67; }
+    .grid { stroke: #2d4439; } .trend { stroke: #8ce6c5; } .trend2 { stroke: #e9ad67; } .dot { fill: #101816; stroke: #8ce6c5; } .ceil { stroke: #e9ad67; } .ceilt { fill: #e9ad67; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; } .ac { fill: #4f46e5; } .ac2 { fill: #0891b2; }
-      .grid { stroke: #ececef; } .trend { stroke: #4f46e5; } .trend2 { stroke: #0891b2; } .dot { fill: #ffffff; stroke: #4f46e5; } .ceil { stroke: #d97706; } .ceilt { fill: #b45309; }
+      .bg { fill: #fbfaf5; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; } .ac { fill: #147d61; } .ac2 { fill: #a45f22; }
+      .grid { stroke: #ececef; } .trend { stroke: #147d61; } .trend2 { stroke: #a45f22; } .dot { fill: #fbfaf5; stroke: #147d61; } .ceil { stroke: #d97706; } .ceilt { fill: #b45309; }
     }
   </style>
   <rect class="bg" width="800" height="340"/>

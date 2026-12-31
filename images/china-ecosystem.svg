@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="中国人工智能产业生态分层图：算力、模型、应用与具身智能，由政策贯穿引导">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; } .ac { fill: #818cf8; }
-    .l1 { fill: #818cf8; fill-opacity: .08; stroke: #818cf8; stroke-opacity: .3; }
-    .l2 { fill: #818cf8; fill-opacity: .14; stroke: #818cf8; stroke-opacity: .45; }
-    .l3 { fill: #22d3ee; fill-opacity: .12; stroke: #22d3ee; stroke-opacity: .45; }
-    .l4 { fill: #22d3ee; fill-opacity: .2; stroke: #22d3ee; stroke-opacity: .6; }
-    .pol { fill: #f472b6; fill-opacity: .1; stroke: #f472b6; stroke-opacity: .5; } .polt { fill: #f9a8d4; }
+    .bg { fill: #101816; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; } .ac { fill: #8ce6c5; }
+    .l1 { fill: #8ce6c5; fill-opacity: .08; stroke: #8ce6c5; stroke-opacity: .3; }
+    .l2 { fill: #8ce6c5; fill-opacity: .14; stroke: #8ce6c5; stroke-opacity: .45; }
+    .l3 { fill: #e9ad67; fill-opacity: .12; stroke: #e9ad67; stroke-opacity: .45; }
+    .l4 { fill: #e9ad67; fill-opacity: .2; stroke: #e9ad67; stroke-opacity: .6; }
+    .pol { fill: #d98a67; fill-opacity: .1; stroke: #d98a67; stroke-opacity: .5; } .polt { fill: #e7b39a; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; } .ac { fill: #4f46e5; }
-      .l1 { fill: #4f46e5; fill-opacity: .05; stroke: #4f46e5; stroke-opacity: .25; }
-      .l2 { fill: #4f46e5; fill-opacity: .09; stroke: #4f46e5; stroke-opacity: .35; }
-      .l3 { fill: #0891b2; fill-opacity: .08; stroke: #0891b2; stroke-opacity: .35; }
-      .l4 { fill: #0891b2; fill-opacity: .13; stroke: #0891b2; stroke-opacity: .5; }
-      .pol { fill: #db2777; fill-opacity: .06; stroke: #db2777; stroke-opacity: .4; } .polt { fill: #be185d; }
+      .bg { fill: #fbfaf5; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; } .ac { fill: #147d61; }
+      .l1 { fill: #147d61; fill-opacity: .05; stroke: #147d61; stroke-opacity: .25; }
+      .l2 { fill: #147d61; fill-opacity: .09; stroke: #147d61; stroke-opacity: .35; }
+      .l3 { fill: #a45f22; fill-opacity: .08; stroke: #a45f22; stroke-opacity: .35; }
+      .l4 { fill: #a45f22; fill-opacity: .13; stroke: #a45f22; stroke-opacity: .5; }
+      .pol { fill: #a45f22; fill-opacity: .06; stroke: #a45f22; stroke-opacity: .4; } .polt { fill: #be185d; }
     }
   </style>
   <rect class="bg" width="800" height="400"/>

@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="人工智能、机器学习与深度学习的包含关系示意图">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; }
-    .ln { stroke: #3a3f4d; } .ac { fill: #818cf8; } .ac2 { fill: #22d3ee; }
-    .c1 { fill: #818cf8; fill-opacity: .07; stroke: #818cf8; stroke-opacity: .5; }
-    .c2 { fill: #818cf8; fill-opacity: .12; stroke: #818cf8; stroke-opacity: .7; }
-    .g1 { stop-color: #818cf8; } .g2 { stop-color: #22d3ee; }
+    .bg { fill: #101816; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; }
+    .ln { stroke: #47645a; } .ac { fill: #8ce6c5; } .ac2 { fill: #e9ad67; }
+    .c1 { fill: #8ce6c5; fill-opacity: .07; stroke: #8ce6c5; stroke-opacity: .5; }
+    .c2 { fill: #8ce6c5; fill-opacity: .12; stroke: #8ce6c5; stroke-opacity: .7; }
+    .g1 { stop-color: #8ce6c5; } .g2 { stop-color: #e9ad67; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; }
-      .ln { stroke: #d4d4d8; } .ac { fill: #4f46e5; } .ac2 { fill: #0891b2; }
-      .c1 { fill: #4f46e5; fill-opacity: .05; stroke: #4f46e5; stroke-opacity: .4; }
-      .c2 { fill: #4f46e5; fill-opacity: .09; stroke: #4f46e5; stroke-opacity: .6; }
-      .g1 { stop-color: #4f46e5; } .g2 { stop-color: #0891b2; }
+      .bg { fill: #fbfaf5; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; }
+      .ln { stroke: #d4d4d8; } .ac { fill: #147d61; } .ac2 { fill: #a45f22; }
+      .c1 { fill: #147d61; fill-opacity: .05; stroke: #147d61; stroke-opacity: .4; }
+      .c2 { fill: #147d61; fill-opacity: .09; stroke: #147d61; stroke-opacity: .6; }
+      .g1 { stop-color: #147d61; } .g2 { stop-color: #a45f22; }
     }
   </style>
   <defs>
@@ -29,8 +29,8 @@
   <text class="m" x="330" y="86" font-size="13" text-anchor="middle">规则系统 · 搜索 · 专家系统 · 机器学习…</text>
   <text class="t" x="330" y="150" font-size="18" font-weight="700" text-anchor="middle">机器学习</text>
   <text class="m" x="330" y="172" font-size="13" text-anchor="middle">决策树 · 支持向量机 · 聚类 · 神经网络</text>
-  <text x="330" y="280" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">深度学习</text>
-  <text x="330" y="304" font-size="13" text-anchor="middle" fill="#ffffff" fill-opacity=".85">多层神经网络 · 大模型</text>
+  <text x="330" y="280" font-size="18" font-weight="700" text-anchor="middle" fill="#fbfaf5">深度学习</text>
+  <text x="330" y="304" font-size="13" text-anchor="middle" fill="#fbfaf5" fill-opacity=".85">多层神经网络 · 大模型</text>
 
   <!-- 右侧时间标注 -->
   <g stroke-width="1" stroke-dasharray="4 4">

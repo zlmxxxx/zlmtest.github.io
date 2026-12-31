@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="扩散模型从纯噪声逐步去噪生成图像的过程示意">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; } .ac { fill: #818cf8; }
-    .frame { fill: none; stroke: #2a2e3a; } .ln { stroke: #52525b; } .chip { fill: #818cf8; fill-opacity: .12; stroke: #818cf8; stroke-opacity: .5; }
+    .bg { fill: #101816; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; } .ac { fill: #8ce6c5; }
+    .frame { fill: none; stroke: #354a42; } .ln { stroke: #557066; } .chip { fill: #8ce6c5; fill-opacity: .12; stroke: #8ce6c5; stroke-opacity: .5; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; } .ac { fill: #4f46e5; }
-      .frame { stroke: #e4e4e7; } .ln { stroke: #a1a1aa; } .chip { fill: #4f46e5; fill-opacity: .07; stroke: #4f46e5; stroke-opacity: .4; }
+      .bg { fill: #fbfaf5; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; } .ac { fill: #147d61; }
+      .frame { stroke: #dce5dd; } .ln { stroke: #a9b9b0; } .chip { fill: #147d61; fill-opacity: .07; stroke: #147d61; stroke-opacity: .4; }
     }
   </style>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1e3a8a"/><stop offset=".6" stop-color="#f472b6"/><stop offset="1" stop-color="#fbbf24"/>
+      <stop offset="0" stop-color="#1e3a8a"/><stop offset=".6" stop-color="#d98a67"/><stop offset="1" stop-color="#e9ad67"/>
     </linearGradient>
     <filter id="noise" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
@@ -21,8 +21,8 @@
       <rect width="120" height="120" fill="url(#sky)"/>
       <circle cx="60" cy="78" r="16" fill="#fde68a"/>
       <polygon points="0,120 0,86 28,58 48,80 72,44 100,74 120,62 120,120" fill="#334155"/>
-      <polygon points="72,44 64,54 72,52 80,56" fill="#f8fafc"/>
-      <polygon points="28,58 22,65 28,64 34,66" fill="#f8fafc"/>
+      <polygon points="72,44 64,54 72,52 80,56" fill="#f2f3e9"/>
+      <polygon points="28,58 22,65 28,64 34,66" fill="#f2f3e9"/>
       <rect y="104" width="120" height="16" fill="#1e293b"/>
     </symbol>
   </defs>

@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="大模型训练四个阶段流程图：预训练、指令微调、对齐与强化学习、部署与工具">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .panel { fill: #151821; stroke: #2a2e3a; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; }
-    .ac { fill: #818cf8; } .arrow { fill: #71717a; } .track { fill: #262a35; }
-    .g1 { stop-color: #818cf8; } .g2 { stop-color: #22d3ee; }
+    .bg { fill: #101816; } .panel { fill: #17231f; stroke: #354a42; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; }
+    .ac { fill: #8ce6c5; } .arrow { fill: #71847b; } .track { fill: #263b32; }
+    .g1 { stop-color: #8ce6c5; } .g2 { stop-color: #e9ad67; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .panel { fill: #f6f6f8; stroke: #e4e4e7; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; }
-      .ac { fill: #4f46e5; } .arrow { fill: #a1a1aa; } .track { fill: #e4e4e7; }
-      .g1 { stop-color: #4f46e5; } .g2 { stop-color: #0891b2; }
+      .bg { fill: #fbfaf5; } .panel { fill: #fbfaf5; stroke: #dce5dd; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; }
+      .ac { fill: #147d61; } .arrow { fill: #a9b9b0; } .track { fill: #dce5dd; }
+      .g1 { stop-color: #147d61; } .g2 { stop-color: #a45f22; }
     }
   </style>
   <defs>

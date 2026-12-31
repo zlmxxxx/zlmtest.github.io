@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-label="人工智能七十年的起伏曲线：两次寒冬后，深度学习与大模型带来持续高涨">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; } .ac { fill: #818cf8; } .ac2 { fill: #22d3ee; }
-    .band { fill: #ffffff; fill-opacity: .025; } .axis { stroke: #3a3f4d; } .line { stroke: #818cf8; } .dot { fill: #0d0f14; stroke: #818cf8; }
-    .cold { fill: #38bdf8; fill-opacity: .08; } .coldt { fill: #38bdf8; }
-    .g1 { stop-color: #818cf8; } .g0 { stop-color: #818cf8; stop-opacity: 0; }
+    .bg { fill: #101816; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; } .ac { fill: #8ce6c5; } .ac2 { fill: #e9ad67; }
+    .band { fill: #fbfaf5; fill-opacity: .025; } .axis { stroke: #47645a; } .line { stroke: #8ce6c5; } .dot { fill: #101816; stroke: #8ce6c5; }
+    .cold { fill: #8ce6c5; fill-opacity: .08; } .coldt { fill: #8ce6c5; }
+    .g1 { stop-color: #8ce6c5; } .g0 { stop-color: #8ce6c5; stop-opacity: 0; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; } .ac { fill: #4f46e5; } .ac2 { fill: #0891b2; }
-      .band { fill: #18181b; fill-opacity: .03; } .axis { stroke: #d4d4d8; } .line { stroke: #4f46e5; } .dot { fill: #ffffff; stroke: #4f46e5; }
-      .cold { fill: #0284c7; fill-opacity: .07; } .coldt { fill: #0284c7; }
-      .g1 { stop-color: #4f46e5; } .g0 { stop-color: #4f46e5; stop-opacity: 0; }
+      .bg { fill: #fbfaf5; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; } .ac { fill: #147d61; } .ac2 { fill: #a45f22; }
+      .band { fill: #18181b; fill-opacity: .03; } .axis { stroke: #d4d4d8; } .line { stroke: #147d61; } .dot { fill: #fbfaf5; stroke: #147d61; }
+      .cold { fill: #147d61; fill-opacity: .07; } .coldt { fill: #147d61; }
+      .g1 { stop-color: #147d61; } .g0 { stop-color: #147d61; stop-opacity: 0; }
     }
   </style>
   <defs>

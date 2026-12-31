@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-label="AI 能力参差不齐示意图：竞赛数学超过人类，读模拟时钟等简单任务却只有约一半准确率">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; } .track { fill: #1c1f28; }
-    .hi { fill: #818cf8; } .lo { fill: #fbbf24; } .base { stroke: #f4f4f5; } .ac { fill: #818cf8; } .warn { fill: #fbbf24; }
+    .bg { fill: #101816; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; } .track { fill: #1b2823; }
+    .hi { fill: #8ce6c5; } .lo { fill: #e9ad67; } .base { stroke: #f2f3e9; } .ac { fill: #8ce6c5; } .warn { fill: #e9ad67; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; } .track { fill: #f1f1f4; }
-      .hi { fill: #4f46e5; } .lo { fill: #d97706; } .base { stroke: #18181b; } .ac { fill: #4f46e5; } .warn { fill: #b45309; }
+      .bg { fill: #fbfaf5; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; } .track { fill: #f2f3e9; }
+      .hi { fill: #147d61; } .lo { fill: #d97706; } .base { stroke: #18181b; } .ac { fill: #147d61; } .warn { fill: #b45309; }
     }
   </style>
   <rect class="bg" width="800" height="340"/>

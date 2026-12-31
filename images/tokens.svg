@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" role="img" aria-label="大模型如何处理文字：切分为 Token，再预测下一个 Token 的概率">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .chip { fill: #818cf8; fill-opacity: .14; stroke: #818cf8; stroke-opacity: .6; }
-    .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; } .ac { fill: #818cf8; } .ac2 { fill: #22d3ee; }
-    .track { fill: #262a35; } .ln { stroke: #3a3f4d; } .model { fill: #151821; stroke: #818cf8; }
+    .bg { fill: #101816; } .chip { fill: #8ce6c5; fill-opacity: .14; stroke: #8ce6c5; stroke-opacity: .6; }
+    .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; } .ac { fill: #8ce6c5; } .ac2 { fill: #e9ad67; }
+    .track { fill: #263b32; } .ln { stroke: #47645a; } .model { fill: #17231f; stroke: #8ce6c5; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .chip { fill: #4f46e5; fill-opacity: .08; stroke: #4f46e5; stroke-opacity: .5; }
-      .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; } .ac { fill: #4f46e5; } .ac2 { fill: #0891b2; }
-      .track { fill: #e4e4e7; } .ln { stroke: #d4d4d8; } .model { fill: #f6f6f8; stroke: #4f46e5; }
+      .bg { fill: #fbfaf5; } .chip { fill: #147d61; fill-opacity: .08; stroke: #147d61; stroke-opacity: .5; }
+      .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; } .ac { fill: #147d61; } .ac2 { fill: #a45f22; }
+      .track { fill: #dce5dd; } .ln { stroke: #d4d4d8; } .model { fill: #fbfaf5; stroke: #147d61; }
     }
   </style>
   <rect class="bg" width="800" height="320"/>

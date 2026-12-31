@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-label="全球 AI 版图示意：美国、欧洲、中东、中国、印度、日韩的 AI 发展重点">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .dotc { fill: #3a3f4d; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; }
-    .card { fill: #151821; stroke: #2a2e3a; } .ac { fill: #818cf8; } .ac2 { fill: #22d3ee; } .pink { fill: #f472b6; } .warm { fill: #fbbf24; } .green { fill: #34d399; }
-    .glow1 { stop-color: #818cf8; stop-opacity: .35; } .glow0 { stop-color: #818cf8; stop-opacity: 0; }
+    .bg { fill: #101816; } .dotc { fill: #47645a; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; }
+    .card { fill: #17231f; stroke: #354a42; } .ac { fill: #8ce6c5; } .ac2 { fill: #e9ad67; } .pink { fill: #d98a67; } .warm { fill: #e9ad67; } .green { fill: #8ce6c5; }
+    .glow1 { stop-color: #8ce6c5; stop-opacity: .35; } .glow0 { stop-color: #8ce6c5; stop-opacity: 0; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .dotc { fill: #d4d4d8; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; }
-      .card { fill: #ffffff; stroke: #e4e4e7; } .ac { fill: #4f46e5; } .ac2 { fill: #0891b2; } .pink { fill: #db2777; } .warm { fill: #d97706; } .green { fill: #059669; }
-      .glow1 { stop-color: #4f46e5; stop-opacity: .18; } .glow0 { stop-color: #4f46e5; stop-opacity: 0; }
+      .bg { fill: #fbfaf5; } .dotc { fill: #d4d4d8; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; }
+      .card { fill: #fbfaf5; stroke: #dce5dd; } .ac { fill: #147d61; } .ac2 { fill: #a45f22; } .pink { fill: #a45f22; } .warm { fill: #d97706; } .green { fill: #147d61; }
+      .glow1 { stop-color: #147d61; stop-opacity: .18; } .glow0 { stop-color: #147d61; stop-opacity: 0; }
     }
   </style>
   <defs>

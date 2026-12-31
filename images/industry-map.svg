@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-label="AI 作为通用技术辐射九大行业的示意图">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .node { fill: #151821; stroke: #2a2e3a; } .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; }
-    .ln { stroke: #818cf8; stroke-opacity: .35; } .ring { stroke: #818cf8; stroke-opacity: .12; } .ac { fill: #818cf8; }
-    .g1 { stop-color: #818cf8; } .g2 { stop-color: #22d3ee; }
+    .bg { fill: #101816; } .node { fill: #17231f; stroke: #354a42; } .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; }
+    .ln { stroke: #8ce6c5; stroke-opacity: .35; } .ring { stroke: #8ce6c5; stroke-opacity: .12; } .ac { fill: #8ce6c5; }
+    .g1 { stop-color: #8ce6c5; } .g2 { stop-color: #e9ad67; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .node { fill: #f6f6f8; stroke: #e4e4e7; } .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; }
-      .ln { stroke: #4f46e5; stroke-opacity: .3; } .ring { stroke: #4f46e5; stroke-opacity: .1; } .ac { fill: #4f46e5; }
-      .g1 { stop-color: #4f46e5; } .g2 { stop-color: #0891b2; }
+      .bg { fill: #fbfaf5; } .node { fill: #fbfaf5; stroke: #dce5dd; } .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; }
+      .ln { stroke: #147d61; stroke-opacity: .3; } .ring { stroke: #147d61; stroke-opacity: .1; } .ac { fill: #147d61; }
+      .g1 { stop-color: #147d61; } .g2 { stop-color: #a45f22; }
     }
   </style>
   <defs>
@@ -33,8 +33,8 @@
   </g>
 
   <circle cx="400" cy="215" r="64" fill="url(#core)"/>
-  <text x="400" y="212" font-size="24" font-weight="800" text-anchor="middle" fill="#ffffff">AI</text>
-  <text x="400" y="236" font-size="12.5" text-anchor="middle" fill="#ffffff" fill-opacity=".9">通用目的技术</text>
+  <text x="400" y="212" font-size="24" font-weight="800" text-anchor="middle" fill="#fbfaf5">AI</text>
+  <text x="400" y="236" font-size="12.5" text-anchor="middle" fill="#fbfaf5" fill-opacity=".9">通用目的技术</text>
 
   <g text-anchor="middle">
     <rect class="node" x="338" y="30" width="124" height="50" rx="12"/>

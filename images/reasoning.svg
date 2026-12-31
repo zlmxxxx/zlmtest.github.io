@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img" aria-label="普通模型直接作答与推理模型先思考再作答的对比示意图">
   <style>
     text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif; }
-    .bg { fill: #0d0f14; } .panel { fill: #151821; stroke: #2a2e3a; } .step { fill: #818cf8; fill-opacity: .12; stroke: #818cf8; stroke-opacity: .55; }
-    .t { fill: #f4f4f5; } .m { fill: #a1a1aa; } .s { fill: #71717a; } .ac { fill: #818cf8; }
-    .ok { fill: #34d399; } .bad { fill: #f87171; } .okb { stroke: #34d399; } .badb { stroke: #f87171; } .ln { stroke: #52525b; }
+    .bg { fill: #101816; } .panel { fill: #17231f; stroke: #354a42; } .step { fill: #8ce6c5; fill-opacity: .12; stroke: #8ce6c5; stroke-opacity: .55; }
+    .t { fill: #f2f3e9; } .m { fill: #a9b9b0; } .s { fill: #71847b; } .ac { fill: #8ce6c5; }
+    .ok { fill: #8ce6c5; } .bad { fill: #e9ad67; } .okb { stroke: #8ce6c5; } .badb { stroke: #e9ad67; } .ln { stroke: #557066; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #ffffff; } .panel { fill: #f6f6f8; stroke: #e4e4e7; } .step { fill: #4f46e5; fill-opacity: .07; stroke: #4f46e5; stroke-opacity: .45; }
-      .t { fill: #18181b; } .m { fill: #52525b; } .s { fill: #71717a; } .ac { fill: #4f46e5; }
-      .ok { fill: #059669; } .bad { fill: #dc2626; } .okb { stroke: #059669; } .badb { stroke: #dc2626; } .ln { stroke: #a1a1aa; }
+      .bg { fill: #fbfaf5; } .panel { fill: #fbfaf5; stroke: #dce5dd; } .step { fill: #147d61; fill-opacity: .07; stroke: #147d61; stroke-opacity: .45; }
+      .t { fill: #18181b; } .m { fill: #557066; } .s { fill: #71847b; } .ac { fill: #147d61; }
+      .ok { fill: #147d61; } .bad { fill: #a45f22; } .okb { stroke: #147d61; } .badb { stroke: #a45f22; } .ln { stroke: #a9b9b0; }
     }
   </style>
   <defs>
